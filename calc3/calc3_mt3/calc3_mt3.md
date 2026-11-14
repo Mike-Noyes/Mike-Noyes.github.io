@@ -11,7 +11,7 @@ This section increases the level of abstraction by focusing on parameterization,
 
 ## Review Material
 
-There are review problems!  But no worked example problems yet (stay tuned for those).
+There are review problems!  There are now also worked example problems!!
 
 * [Worked Example Problems](calc3_mt3_examples.pdf)
 * [Review Problems](calc3_mt3_review.html)
