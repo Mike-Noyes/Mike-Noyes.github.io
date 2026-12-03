@@ -16,6 +16,7 @@ The new material that will be tested on the final includes:
 ## Review Material
 
 * [Final Exam Formula Sheet](calc3_final_formula.pdf)
+* [Final Exam Geometric Study Sheet](calc3_geometry_study.pdf)
 * [Final Exam Example Problems](calc3_final_examples.pdf)
 * [Final Exam Review Problems](calc3_final_review.html)
 
