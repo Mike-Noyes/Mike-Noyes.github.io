@@ -1,12 +1,23 @@
 # This is the homepage for the Calc 3 Final Exam material.
 
-## Quick Introduction
+## Overview
 
-The final exam covers the central concepts from the entire course, with emphasis on vectors, parameterization, and multivariable reasoning.
+The final exam will be cumulative, with roughly equal amounts coming from the old material (everything tested on the three midterms) and new material.
 
-## Course Material
+The new material that will be tested on the final includes:
+* Green's Theorem
+* Curl and Divergence
+* Surface Integrals of Vector Fields (Flux Integrals)
+* Stokes' Theorem
+* The Divergence Theorem (Gauss's Theorem)
 
-* [Final Exam Notes](calc3_final.html)
+
+
+## Review Material
+
+* [Final Exam Formula Sheet](calc3_final.html)
+* [Final Exam Example Problems]()
+* [Final Exam Practice Problems]()
 
 ## Navigation
 
