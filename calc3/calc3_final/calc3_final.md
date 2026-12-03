@@ -17,6 +17,7 @@ The new material that will be tested on the final includes:
 
 * [Final Exam Formula Sheet](calc3_final_formula.pdf)
 * [Final Exam Geometric Study Sheet](calc3_geometry_study.pdf)
+* [Difference between Parameterization and Change of Variables](calc3_param_notes.pdf)
 * [Final Exam Example Problems](calc3_final_examples.pdf)
 * [Final Exam Review Problems](calc3_final_review.html)
 
