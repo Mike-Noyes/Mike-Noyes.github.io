@@ -406,5 +406,9 @@ New material: Green’s Theorem through the Divergence Theorem. These are origin
 
 ## Navigation
 
+* [Back to the Calc 3 Final Page](calc3_final.html)
 * [Back to the Calc 3 Main Page](../../calc3.html)
 * [Back to Home](../../index.html)
+
+
+
