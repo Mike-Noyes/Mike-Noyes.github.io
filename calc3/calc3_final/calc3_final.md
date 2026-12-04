@@ -15,6 +15,7 @@ The new material that will be tested on the final includes:
 
 ## Review Material
 
+* [Integration: A Connected View](calc3_integration_chart.pdf)
 * [Final Exam Formula Sheet](calc3_final_formula.pdf)
 * [Final Exam Geometric Study Sheet](calc3_geometry_study.pdf)
 * [Difference between Parameterization and Change of Variables](calc3_param_notes.pdf)
