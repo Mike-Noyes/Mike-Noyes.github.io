@@ -13,6 +13,16 @@ I plan to do the following on this page:
 ---
 -->
 
+## [Conatus Creatives](https://mike-noyes.github.io/conatus/)
+
+*Physical Technology*
+
+An ongoing project devoted to the development of physical instruments, mathematical games, creative technologies, and environments for the construction and exploration of worlds.
+
+**We make tools. You make worlds.**
+
+*A Garden, not a Factory.*
+
 ## About Me
 
 I received my PhD from CU Boulder in the Spring of 2011.  I worked with Brian Rider (now at Temple University) in Random Matrix Theory.  After spending one year at the University of Waterloo doing Post Doc work with Andu Nica in Free Probability Theory, I taught at Bard High School Early College in Manhattan for 8 years.  I returned to CU Boulder in the Fall of 2020 and have been here ever since.  I am currently a Lecturer in the Mathematics Department.  I teach undergraduate courses, mainly in the Calculus sequence.
